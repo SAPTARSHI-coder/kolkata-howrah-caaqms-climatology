@@ -1,5 +1,5 @@
 """
-Generate Publication-Grade Figures for Paper 1
+Generate Publication-Grade Figures
 Includes:
 - Fig 1: High-resolution study area map with Hooghly River, station coordinates, archetypes, and scale bar.
 - Fig 2: Monthly seasonal trends (PM2.5, PM10, PM ratio) with shaded SD bands.
@@ -31,10 +31,9 @@ plt.rcParams['figure.titlesize'] = 14
 plt.rcParams['figure.dpi'] = 300
 plt.rcParams['savefig.dpi'] = 300
 
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-BASE_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, ".."))
-DATA_DIR = os.path.join(BASE_DIR, "data", "Cleaned_Station_Data")
-OUT_FIG_DIR = os.path.join(BASE_DIR, "figures")
+DATA_DIR = os.path.join(os.path.dirname(__file__), '../data/Cleaned_Station_Data')
+from pathlib import Path
+OUT_FIG_DIR = str(Path(__file__).resolve().parent.parent / 'figures')
 os.makedirs(OUT_FIG_DIR, exist_ok=True)
 
 # Station Metadata
@@ -107,11 +106,18 @@ print(f"Loaded {len(data_cache)} station datasets.")
 def generate_figure_1():
     print("Generating Figure 1: Multi-Scale Study Area Map from GIS layers...")
     from PIL import Image
-    gis_dir = os.path.join(BASE_DIR, "gis_layers")
+    gis_dir = os.path.join(OUT_FIG_DIR, "gis_layers")
     p1 = os.path.join(gis_dir, "01_india_national_context.png")
     p2 = os.path.join(gis_dir, "02_west_bengal_regional_context.png")
     p3 = os.path.join(gis_dir, "03_kolkata_howrah_selected_locations.png")
     
+    if not (os.path.exists(p1) and os.path.exists(p2) and os.path.exists(p3)):
+        # Fallback to brain user uploaded directory if not found locally
+        brain_dir = "/Users/saptarshisadhu/.gemini/antigravity/brain/3f58de79-7aa8-4354-b9e3-2d0be0384edf/.user_uploaded"
+        p1 = os.path.join(brain_dir, "media_1792993133252_e0cbc0bb.png")
+        p2 = os.path.join(brain_dir, "media_1792993133252_b489b9aa.png")
+        p3 = os.path.join(brain_dir, "media_1792993133257_433495da.png")
+
     im1 = Image.open(p1).convert("RGB")
     im2 = Image.open(p2).convert("RGB")
     im3 = Image.open(p3).convert("RGB")

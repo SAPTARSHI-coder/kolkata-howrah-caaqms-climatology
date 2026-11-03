@@ -1,6 +1,6 @@
 """
 Generate Figure 1 (Multi-Scale Study Area Map) and Figure 5 (Bivariate Polar Surfaces)
-Paper 1: Continuous Observational Climatology and Trans-Hooghly Directional Transport
+Continuous Observational Climatology and Trans-Hooghly Directional Transport
 """
 import os
 import numpy as np
