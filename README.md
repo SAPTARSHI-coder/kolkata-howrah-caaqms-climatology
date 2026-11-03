@@ -60,9 +60,9 @@ kolkata-howrah-caaqms-climatology/
 │   ├── Cleaned_Station_Data/          <-- 26 station-year Excel datasets (2024 & 2025)
 │   ├── master_station_metadata.csv    <-- Coordinates, archetypes, and elevation
 │   └── benchmarks/                    <-- Chronological forecasting benchmark tables
-│       ├── paper1_10station_forecasting_benchmark.csv
-│       ├── paper1_forecasting_benchmark_results.csv
-│       └── paper1_proof_results.csv
+│       ├── 10station_forecasting_benchmark.csv
+│       ├── forecasting_benchmark_summary.csv
+│       └── climatology_verification_results.csv
 │
 ├── figures/                           <-- High-resolution publication artwork (300 DPI)
 │   ├── fig1_study_area_map.png        (Composite 3-panel study area map)
@@ -79,7 +79,7 @@ kolkata-howrah-caaqms-climatology/
 └── scripts/
     ├── run_10station_forecasting_benchmark.py  <-- 1-h & 24-h chronological benchmark
     ├── generate_fig1_composite_and_polar.py    <-- Builds Fig 1 & Fig 5
-    ├── generate_paper1_figures.py              <-- Builds Fig 2, Fig 3, Fig 4
+    ├── generate_figures.py              <-- Builds Fig 2, Fig 3, Fig 4
     └── utils/
         ├── qc_pipeline.py          <-- 3-tier QC (physical, freezing, gap filling)
         ├── polar_plot_utils.py     <-- Carslaw & Ropkins bivariate polar KDE
@@ -120,7 +120,7 @@ Evaluates 1-hour and 24-hour day-ahead forecasting using strictly chronological 
 ```bash
 python scripts/run_10station_forecasting_benchmark.py
 ```
-*Outputs summary metrics and saves `data/benchmarks/paper1_10station_forecasting_benchmark.csv`.*
+*Outputs summary metrics and saves `data/benchmarks/10station_forecasting_benchmark.csv`.*
 
 ### 2. Generate Figure 1 & Figure 5 (Polar Transport Surfaces)
 Builds the composite multi-scale GIS map and computes kernel-smoothed bivariate polar concentration surfaces:
@@ -132,7 +132,7 @@ python scripts/generate_fig1_composite_and_polar.py
 ### 3. Generate Figures 2, 3, and 4
 Generates the monthly temporal dynamics, diurnal profiles, and multi-scale correlation heatmap:
 ```bash
-python scripts/generate_paper1_figures.py
+python scripts/generate_figures.py
 ```
 
 ---

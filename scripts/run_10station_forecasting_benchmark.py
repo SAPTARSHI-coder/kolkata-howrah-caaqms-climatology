@@ -1,6 +1,6 @@
 """
 Comprehensive 10-Station Chronological Forecasting Benchmark
-Paper 1: Continuous Observational Climatology and Trans-Hooghly Directional Transport
+Continuous Observational Climatology and Trans-Hooghly Directional Transport
 
 Evaluates 1-hour and 24-hour PM2.5 forecasting under a strictly chronological
 train (2024) -> test (2025) split across all 10 compliant CAAQMS stations in Kolkata and Howrah.
@@ -127,7 +127,7 @@ def main():
             records.append(res)
     
     df_res = pd.DataFrame(records)
-    out_csv = os.path.join(OUT_DIR, "paper1_10station_forecasting_benchmark.csv")
+    out_csv = os.path.join(OUT_DIR, "10station_forecasting_benchmark.csv")
     df_res.to_csv(out_csv, index=False)
     print(f"\n[OK] Results saved to {out_csv}")
 

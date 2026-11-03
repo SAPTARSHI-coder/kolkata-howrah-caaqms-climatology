@@ -1,5 +1,5 @@
 """
-Generate Publication-Grade Figures for Paper 1 (Urban Climate)
+Generate Publication-Grade Figures (Urban Climate)
 Includes:
 - Fig 1: High-resolution study area map with Hooghly River, station coordinates, archetypes, and scale bar.
 - Fig 2: Monthly seasonal trends (PM2.5, PM10, PM ratio) with shaded SD bands.

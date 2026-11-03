@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+authors:
+  - family-names: Sadhu
+    given-names: Saptarshi
+    affiliation: "School of Engineering and Technology, Adamas University, Kolkata 700126, India"
+    email: "saptarshi1.sadhu@stu.adamasuniversity.ac.in"
+title: "Continuous Observational Climatology and Trans-Hooghly Directional Transport across the Kolkata–Howrah Conurbation: A Multi-Station Ground Investigation across 13 CAAQMS Stations"
+version: 1.0.0
+date-released: 2026-10-26
+url: "https://github.com/SAPTARSHI-coder/kolkata-howrah-caaqms-climatology"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Sadhu
+      given-names: Saptarshi
+  journal: "Urban Climate"
+  title: "Continuous Observational Climatology and Trans-Hooghly Directional Transport across the Kolkata–Howrah Conurbation: A Multi-Station Ground Investigation across 13 CAAQMS Stations"
+  year: 2026
+  publisher: "Elsevier"

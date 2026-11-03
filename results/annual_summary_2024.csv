@@ -1,0 +1,14 @@
+Station_Name,Latitude,Longitude,Bank,Archetype,PM2.5_mean,PM2.5_sd,PM10_mean,PM10_sd,NO2_mean,SO2_mean,O3_mean,AT_mean,RH_mean,WS_mean,Completeness_pct
+Ballygunge,22.526,88.369,East,Commercial/Residential,51.0,41.5,97.9,71.3,32.8,8.6,29.8,28.3,75.0,0.87,92.3
+Barrackpore (SVSPA),22.766,88.365,North,Suburban Outpost,53.3,43.7,95.4,68.4,12.2,5.5,16.3,27.4,84.1,0.87,57.0
+Belur Math,22.636,88.352,West,Industrial/Suburban,44.0,33.1,98.8,77.4,24.7,8.2,24.9,27.3,83.4,1.0,83.2
+Bidhannagar,22.58,88.433,East,Traffic/IT Corridor,45.3,34.0,88.9,57.6,22.5,9.0,27.0,26.8,81.7,0.29,86.3
+Botanical Garden,22.547,88.294,West,Green Background,44.9,39.2,78.6,54.7,12.5,4.1,24.5,28.4,78.5,0.66,39.1
+Dasnagar,22.592,88.305,West,Heavy Industrial,113.5,62.1,189.3,97.7,47.4,17.0,55.7,25.0,67.9,0.95,19.5
+Fort William,22.553,88.344,East,Green Background,47.9,33.2,97.4,62.4,40.4,8.6,34.8,27.6,79.8,1.19,89.5
+Ghusuri,22.582,88.316,West,Heavy Industrial,69.2,57.8,118.7,94.7,20.8,4.9,16.2,26.7,77.4,1.34,87.0
+Jadavpur,22.499,88.371,East,Commercial/Residential,43.9,33.0,91.7,68.1,20.3,4.9,25.3,28.0,81.2,0.37,89.5
+Padmapukur,22.565,88.307,West,Industrial/Suburban,59.3,45.8,106.8,62.7,25.2,11.0,25.1,27.0,83.4,0.58,83.8
+Rabindra Bharati,22.593,88.372,East,Traffic Corridor,38.6,32.2,87.2,65.7,22.0,9.1,33.7,26.7,69.0,0.87,89.2
+Rabindra Sarovar,22.508,88.358,East,Green Background,39.6,29.6,72.4,42.0,36.5,11.0,28.1,26.8,80.7,0.62,84.1
+Victoria Memorial,22.544,88.343,East,Green Background,47.2,35.0,104.4,64.3,17.2,8.0,26.7,27.2,78.5,1.6,86.4
