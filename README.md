@@ -1,8 +1,17 @@
+<!-- BLIND-SAFE-RESEARCH-HEADER -->
+<p align="center">
+  <a href="https://orcid.org/0009-0009-7505-1973"><img src="https://img.shields.io/badge/ORCID-0009--0009--7505--1973-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <img src="https://img.shields.io/badge/Reproducibility-SEED%3D42-10b981?style=flat-square" alt="SEED=42" />
+  <a href="https://saptarshisadhu.in/research.html"><img src="https://img.shields.io/badge/Portfolio-Research_Archive-3b82f6?style=flat-square" alt="Research Archive" /></a>
+</p>
+
+> **Manuscript Status**: *Under external peer review at an international peer-reviewed journal.* (Target venue withheld during peer review.)
+
 # Continuous Observational Climatology and Trans-Hooghly Directional Transport across the Kolkata–Howrah Conurbation
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Target: Urban Climate](https://img.shields.io/badge/Journal-Urban%20Climate%20(Elsevier%2C%20Q1)-0073B1.svg)](https://www.sciencedirect.com/journal/urban-climate)
+[![Target: an international peer-reviewed journal](https://img.shields.io/badge/Journal-Urban%20Climate%20(Elsevier%2C%20Q1)-0073B1.svg)](https://www.sciencedirect.com/journal/urban-climate)
 
 This repository contains the complete open-source reproducibility pipelines, quality-controlled datasets, GIS layers, and analysis scripts accompanying the research manuscript:
 
@@ -10,7 +19,7 @@ This repository contains the complete open-source reproducibility pipelines, qua
 > **Author:** Saptarshi Sadhu (Sole Author)  
 > **Affiliation:** Adamas University, Kolkata 700126, West Bengal, India  
 > **Correspondence:** `saptarshi1.sadhu@stu.adamasuniversity.ac.in` | `saptarshisadhuofficial@gmail.com`  
-> **Target Journal:** *Urban Climate* (Elsevier, Q1, Impact Factor: 6.0, CiteScore: 10.3)
+> **Target Journal:** an international peer-reviewed journal (Elsevier, Q1, Impact Factor: 6.0, CiteScore: 10.3)
 
 ---
 
@@ -154,7 +163,7 @@ If you use this code or dataset in your research, please cite:
 @article{sadhu2026urbanclimate,
   title={Continuous Observational Climatology and Trans-Hooghly Directional Transport across the Kolkata--Howrah Conurbation: A Multi-Station Ground Investigation across 13 CAAQMS Stations},
   author={Sadhu, Saptarshi},
-  journal={Urban Climate},
+  journal={an international peer-reviewed journal},
   year={2026},
   publisher={Elsevier},
   note={Under Review}
