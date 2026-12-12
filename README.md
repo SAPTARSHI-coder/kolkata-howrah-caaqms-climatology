@@ -19,7 +19,7 @@ This repository contains the complete open-source reproducibility pipelines, qua
 > **Author:** Saptarshi Sadhu (Sole Author)  
 > **Affiliation:** Adamas University, Kolkata 700126, West Bengal, India  
 > **Correspondence:** `saptarshi1.sadhu@stu.adamasuniversity.ac.in` | `saptarshisadhuofficial@gmail.com`  
-> **Target Journal:** an international peer-reviewed journal (Elsevier, Q1, Impact Factor: 6.0, CiteScore: 10.3)
+> **Target Journal:** withheld during peer review (blind-safe).
 
 ---
 
@@ -160,12 +160,11 @@ The raw 15-minute telemetry was collected from the Central Pollution Control Boa
 If you use this code or dataset in your research, please cite:
 
 ```bibtex
-@article{sadhu2026urbanclimate,
+@article{sadhu2026caaqms,
   title={Continuous Observational Climatology and Trans-Hooghly Directional Transport across the Kolkata--Howrah Conurbation: A Multi-Station Ground Investigation across 13 CAAQMS Stations},
   author={Sadhu, Saptarshi},
   journal={an international peer-reviewed journal},
   year={2026},
-  publisher={Elsevier},
   note={Under Review}
 }
 ```
