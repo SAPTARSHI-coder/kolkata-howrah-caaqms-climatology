@@ -11,7 +11,6 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Target: an international peer-reviewed journal](https://img.shields.io/badge/Journal-Urban%20Climate%20(Elsevier%2C%20Q1)-0073B1.svg)](https://www.sciencedirect.com/journal/urban-climate)
 
 This repository contains the complete open-source reproducibility pipelines, quality-controlled datasets, GIS layers, and analysis scripts accompanying the research manuscript:
 
