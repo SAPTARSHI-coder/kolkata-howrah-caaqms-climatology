@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate Publication-Grade Figure 1 and Figure 5 (Urban Climate).
+Generate Publication-Grade Figure 1 and Figure 5.
 """
 import os
 import sys
